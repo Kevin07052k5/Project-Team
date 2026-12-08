@@ -70,6 +70,7 @@
             // 
             // mnuBangke
             // 
+            mnuBangke.Image = Properties.Resources.Screenshot_2026_12_08_120608;
             mnuBangke.Name = "mnuBangke";
             mnuBangke.ShortcutKeys = Keys.F1;
             mnuBangke.Size = new Size(261, 26);
