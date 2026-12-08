@@ -6,5 +6,10 @@ namespace Lab_ASM_4._3
         {
             InitializeComponent();
         }
+
+        private void label5_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
